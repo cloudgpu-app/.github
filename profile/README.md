@@ -5,7 +5,7 @@ On-demand GPU rentals (per-minute billing, stops when destroyed) and an OpenAI-c
 - **Rent a GPU**: [cloudgpu.app/rent-gpu](https://cloudgpu.app/rent-gpu?utm_source=github&utm_medium=github&utm_campaign=v4) · Live inventory on [/deploy](https://cloudgpu.app/deploy?utm_source=github&utm_medium=github&utm_campaign=v4) · Current rates on [/pricing](https://cloudgpu.app/pricing?utm_source=github&utm_medium=github&utm_campaign=v4)
 - **OpenAI-Compatible Model API**: [cloudgpu.app/api](https://cloudgpu.app/api?utm_source=github&utm_medium=github&utm_campaign=v4)
 - **MCP Server Docs**: [cloudgpu.app/docs/mcp](https://cloudgpu.app/docs/mcp?utm_source=github&utm_medium=github&utm_campaign=v4)
-- **GPU VRAM Calculator (100 models, no signup)**: [cloudgpu.app/gpu-vram-calculator](https://cloudgpu.app/gpu-vram-calculator?utm_source=github&utm_medium=github&utm_campaign=v4) (per-model pages e.g. [DeepSeek R1](https://cloudgpu.app/vram/deepseek-r1?utm_source=github&utm_medium=github&utm_campaign=v4), [Llama 3.3 70B](https://cloudgpu.app/vram/llama-3-3-70b?utm_source=github&utm_medium=github&utm_campaign=v4), [Qwen3 32B](https://cloudgpu.app/vram/qwen3-32b?utm_source=github&utm_medium=github&utm_campaign=v4))
+- **GPU VRAM Calculator (100 models, no signup)**: [cloudgpu.app/gpu-vram-calculator](https://cloudgpu.app/gpu-vram-calculator?utm_source=github&utm_medium=github&utm_campaign=v4) · [中文版显存计算器](https://cloudgpu.app/zh/gpu-vram-calculator?utm_source=github&utm_medium=github&utm_campaign=v4) (per-model pages e.g. [DeepSeek R1](https://cloudgpu.app/vram/deepseek-r1?utm_source=github&utm_medium=github&utm_campaign=v4), [Llama 3.3 70B](https://cloudgpu.app/vram/llama-3-3-70b?utm_source=github&utm_medium=github&utm_campaign=v4), [Qwen3 32B](https://cloudgpu.app/vram/qwen3-32b?utm_source=github&utm_medium=github&utm_campaign=v4))
 
 ## Starter Repositories & Templates
 
@@ -25,6 +25,9 @@ On-demand GPU rentals (per-minute billing, stops when destroyed) and an OpenAI-c
 
 ## Quick Launch in Google Colab
 
+- **中文大模型显存选卡与 vLLM / Ollama 部署预检（DeepSeek-R1 / Qwen3-32B / Llama 3.3 70B）**: [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/cloudgpu-app/cloudgpu-notebooks/blob/main/zh-gpu-vram-selection-and-vllm-ollama-deploy.ipynb)
+- **vLLM Speculative Decoding (Draft / EAGLE / N-gram) VRAM Pre-flight & A/B Harness**: [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/cloudgpu-app/cloudgpu-notebooks/blob/main/vllm-speculative-decoding-vram-preflight.ipynb)
+- **FLUX.1 & SDXL LoRA OOM, `bitsandbytes`, `meta` Tensor & `bf16` Troubleshooting**: [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/cloudgpu-app/cloudgpu-notebooks/blob/main/flux-sdxl-lora-oom-and-cuda-troubleshooting.ipynb)
 - **H100 / H200 / B200 × Llama 3.3 70B vLLM Serving VRAM Preflight (BF16/FP8/AWQ)**: [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/cloudgpu-app/cloudgpu-notebooks/blob/main/h200-b200-llama-3-3-70b-vllm-serving-preflight.ipynb)
 - **Qwen3-32B: Ollama vs. vLLM Concurrency VRAM Preflight & Benchmark**: [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/cloudgpu-app/cloudgpu-notebooks/blob/main/qwen3-32b-ollama-vs-vllm-benchmark-preflight.ipynb)
 - **H100 / H200 / B200 Full Fine-Tuning (FSDP / ZeRO-3) VRAM Preflight**: [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/cloudgpu-app/cloudgpu-notebooks/blob/main/b200-h200-fsdp-full-finetune-preflight.ipynb)
