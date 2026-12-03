@@ -1,0 +1,36 @@
+# CloudGPU
+
+On-demand GPU rentals (per-minute billing, stops when destroyed) and an OpenAI-compatible model API (`https://cloudgpu.app/v1`) on one prepaid balance — built for developers, ML engineers, and AI agents.
+
+- **Rent a GPU**: [cloudgpu.app/rent-gpu](https://cloudgpu.app/rent-gpu?utm_source=github&utm_medium=github&utm_campaign=v4) · Live inventory on [/deploy](https://cloudgpu.app/deploy?utm_source=github&utm_medium=github&utm_campaign=v4) · Current rates on [/pricing](https://cloudgpu.app/pricing?utm_source=github&utm_medium=github&utm_campaign=v4)
+- **OpenAI-Compatible Model API**: [cloudgpu.app/api](https://cloudgpu.app/api?utm_source=github&utm_medium=github&utm_campaign=v4)
+- **MCP Server Docs**: [cloudgpu.app/docs/mcp](https://cloudgpu.app/docs/mcp?utm_source=github&utm_medium=github&utm_campaign=v4)
+
+## Starter Repositories & Templates
+
+| Repository | Workload | Landing Page & Template |
+|---|---|---|
+| [`comfyui-flux-on-rented-gpu`](https://github.com/cloudgpu-app/comfyui-flux-on-rented-gpu) | ComfyUI + FLUX.1 image generation with VRAM preflight & API client | [ComfyUI GPUs](https://cloudgpu.app/rent-gpu-for-comfyui?utm_source=github&utm_medium=github&utm_campaign=v4) · [ComfyUI Template](https://cloudgpu.app/templates/comfyui?utm_source=github&utm_medium=github&utm_campaign=v4) |
+| [`vllm-openai-server-on-rented-gpu`](https://github.com/cloudgpu-app/vllm-openai-server-on-rented-gpu) | Serve LLMs with vLLM (KV-cache estimator, streaming client, benchmark) | [vLLM GPUs](https://cloudgpu.app/rent-gpu-for-vllm?utm_source=github&utm_medium=github&utm_campaign=v4) · [vLLM Template](https://cloudgpu.app/templates/vllm?utm_source=github&utm_medium=github&utm_campaign=v4) |
+| [`cloudgpu-notebooks`](https://github.com/cloudgpu-app/cloudgpu-notebooks) | Runnable Colab & Jupyter notebooks: QLoRA fine-tuning, Whisper batch transcription, LangChain + OpenAI SDK | [LoRA Fine-Tuning GPUs](https://cloudgpu.app/rent-gpu-for-lora-fine-tuning?utm_source=github&utm_medium=github&utm_campaign=v4) · [LLM Inference GPUs](https://cloudgpu.app/rent-gpu-for-llm-inference?utm_source=github&utm_medium=github&utm_campaign=v4) |
+| [`cloudgpu-mcp`](https://github.com/cloudgpu-app/cloudgpu-mcp) | Official MCP server (stdio & remote Streamable HTTP) with quote-first spending caps | [MCP Setup Docs](https://cloudgpu.app/docs/mcp?utm_source=github&utm_medium=github&utm_campaign=v4) |
+| [`cloudgpu-examples`](https://github.com/cloudgpu-app/cloudgpu-examples) | Agent compute discovery, Ollama/vLLM tunnel examples, and SDK starters | [Ollama Template](https://cloudgpu.app/templates/ollama?utm_source=github&utm_medium=github&utm_campaign=v4) · [Model API](https://cloudgpu.app/api?utm_source=github&utm_medium=github&utm_campaign=v4) |
+| [`cloudgpu-agent-skills`](https://github.com/cloudgpu-app/cloudgpu-agent-skills) | Reusable agent skills for GPU compute planning and model API usage | [MCP Setup Docs](https://cloudgpu.app/docs/mcp?utm_source=github&utm_medium=github&utm_campaign=v4) |
+
+## Quick Launch in Google Colab
+
+- **QLoRA Fine-Tuning (Qwen2.5 + PEFT/TRL)**: [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/cloudgpu-app/cloudgpu-notebooks/blob/main/lora-finetune-qwen-on-rented-gpu.ipynb)
+- **Batch Audio Transcription (`faster-whisper`)**: [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/cloudgpu-app/cloudgpu-notebooks/blob/main/whisper-batch-transcribe-on-rented-gpu.ipynb)
+- **Model API + LangChain (`https://cloudgpu.app/v1`)**: [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/cloudgpu-app/cloudgpu-notebooks/blob/main/cloudgpu-openai-api-langchain.ipynb)
+
+## Connect via MCP
+
+```bash
+npx -y cloudgpu-mcp
+```
+
+Or connect any Streamable HTTP MCP client to `https://cloudgpu.app/mcp`. Full client instructions are at [cloudgpu.app/docs/mcp](https://cloudgpu.app/docs/mcp?utm_source=github&utm_medium=github&utm_campaign=v4).
+
+---
+
+Maintained by the CloudGPU team. Current GPU availability is shown on [/deploy](https://cloudgpu.app/deploy?utm_source=github&utm_medium=github&utm_campaign=v4) and current billing rates are published on [/pricing](https://cloudgpu.app/pricing?utm_source=github&utm_medium=github&utm_campaign=v4).
