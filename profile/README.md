@@ -25,6 +25,8 @@ On-demand GPU rentals (per-minute billing, stops when destroyed) and an OpenAI-c
 
 ## Quick Launch in Google Colab
 
+- **SGLang vs. vLLM VRAM Preflight & Launcher (Qwen3-32B & DeepSeek-R1)**: [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/cloudgpu-app/cloudgpu-notebooks/blob/main/sglang-vs-vllm-qwen-deepseek-preflight.ipynb)
+- **中文 ComfyUI FLUX.1 与 Wan 2.1/2.2 显存预检与分块 VAE 参数生成**: [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/cloudgpu-app/cloudgpu-notebooks/blob/main/zh-comfyui-flux-wan2-vram-preflight.ipynb)
 - **ComfyUI FLUX.1-Fill (Inpaint) + Tiled Upscale Batch Pipeline**: [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/cloudgpu-app/cloudgpu-notebooks/blob/main/comfyui-flux-inpaint-and-upscale-batch-on-rented-gpu.ipynb)
 - **日本語版：LLM & ComfyUI GPU VRAM 試算・起動プリフライト（DeepSeek-R1 / Qwen3-32B / FLUX.1）**: [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/cloudgpu-app/cloudgpu-notebooks/blob/main/ja-gpu-vram-selection-and-vllm-comfyui-preflight.ipynb)
 - **中文大模型显存选卡与 vLLM / Ollama 部署预检（DeepSeek-R1 / Qwen3-32B / Llama 3.3 70B）**: [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/cloudgpu-app/cloudgpu-notebooks/blob/main/zh-gpu-vram-selection-and-vllm-ollama-deploy.ipynb)
