@@ -25,6 +25,7 @@ On-demand GPU rentals (per-minute billing, stops when destroyed) and an OpenAI-c
 
 ## Quick Launch in Google Colab
 
+- **ComfyUI FLUX.1-Fill (Inpaint) + Tiled Upscale Batch Pipeline**: [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/cloudgpu-app/cloudgpu-notebooks/blob/main/comfyui-flux-inpaint-and-upscale-batch-on-rented-gpu.ipynb)
 - **日本語版：LLM & ComfyUI GPU VRAM 試算・起動プリフライト（DeepSeek-R1 / Qwen3-32B / FLUX.1）**: [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/cloudgpu-app/cloudgpu-notebooks/blob/main/ja-gpu-vram-selection-and-vllm-comfyui-preflight.ipynb)
 - **中文大模型显存选卡与 vLLM / Ollama 部署预检（DeepSeek-R1 / Qwen3-32B / Llama 3.3 70B）**: [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/cloudgpu-app/cloudgpu-notebooks/blob/main/zh-gpu-vram-selection-and-vllm-ollama-deploy.ipynb)
 - **vLLM Speculative Decoding (Draft / EAGLE / N-gram) VRAM Pre-flight & A/B Harness**: [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/cloudgpu-app/cloudgpu-notebooks/blob/main/vllm-speculative-decoding-vram-preflight.ipynb)
