@@ -22,6 +22,7 @@ On-demand GPU rentals (per-minute billing, stops when destroyed) and an OpenAI-c
 
 ## Quick Launch in Google Colab
 
+- **vLLM FP8 KV-Cache & CUDA Graph Tuning (RTX 5090 / 48GB / 80GB)**: [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/cloudgpu-app/cloudgpu-notebooks/blob/main/vllm-fp8-kv-cache-tuning-on-rented-gpu.ipynb)
 - **ComfyUI SDXL + ControlNet Batch Rendering**: [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/cloudgpu-app/cloudgpu-notebooks/blob/main/comfyui-sdxl-controlnet-batch-on-rented-gpu.ipynb)
 - **Ollama + Open WebUI VRAM & KV-Cache Preflight**: [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/cloudgpu-app/cloudgpu-notebooks/blob/main/ollama-openwebui-on-rented-gpu.ipynb)
 - **Wan 2.1 / 2.2 Video in ComfyUI (VRAM & `VAEDecodeTiled`)**: [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/cloudgpu-app/cloudgpu-notebooks/blob/main/wan2-video-comfyui-on-rented-gpu.ipynb)
