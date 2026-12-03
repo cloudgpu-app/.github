@@ -22,6 +22,7 @@ On-demand GPU rentals (per-minute billing, stops when destroyed) and an OpenAI-c
 
 ## Quick Launch in Google Colab
 
+- **H100 / H200 / B200 Full Fine-Tuning (FSDP / ZeRO-3) VRAM Preflight**: [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/cloudgpu-app/cloudgpu-notebooks/blob/main/b200-h200-fsdp-full-finetune-preflight.ipynb)
 - **DeepSeek-R1 (671B MoE & Distill) VRAM Sizing & vLLM/SGLang Serving**: [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/cloudgpu-app/cloudgpu-notebooks/blob/main/deepseek-r1-vram-sizing-and-serving-on-rented-gpu.ipynb)
 - **Multi-GPU PyTorch DDP / FSDP (`torchrun`) & NCCL Preflight**: [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/cloudgpu-app/cloudgpu-notebooks/blob/main/jupyter-pytorch-ddp-multi-gpu-on-rented-gpu.ipynb)
 - **vLLM FP8 KV-Cache & CUDA Graph Tuning (RTX 5090 / 48GB / 80GB)**: [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/cloudgpu-app/cloudgpu-notebooks/blob/main/vllm-fp8-kv-cache-tuning-on-rented-gpu.ipynb)
