@@ -22,6 +22,8 @@ On-demand GPU rentals (per-minute billing, stops when destroyed) and an OpenAI-c
 
 ## Quick Launch in Google Colab
 
+- **DeepSeek-R1 (671B MoE & Distill) VRAM Sizing & vLLM/SGLang Serving**: [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/cloudgpu-app/cloudgpu-notebooks/blob/main/deepseek-r1-vram-sizing-and-serving-on-rented-gpu.ipynb)
+- **Multi-GPU PyTorch DDP / FSDP (`torchrun`) & NCCL Preflight**: [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/cloudgpu-app/cloudgpu-notebooks/blob/main/jupyter-pytorch-ddp-multi-gpu-on-rented-gpu.ipynb)
 - **vLLM FP8 KV-Cache & CUDA Graph Tuning (RTX 5090 / 48GB / 80GB)**: [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/cloudgpu-app/cloudgpu-notebooks/blob/main/vllm-fp8-kv-cache-tuning-on-rented-gpu.ipynb)
 - **ComfyUI SDXL + ControlNet Batch Rendering**: [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/cloudgpu-app/cloudgpu-notebooks/blob/main/comfyui-sdxl-controlnet-batch-on-rented-gpu.ipynb)
 - **Ollama + Open WebUI VRAM & KV-Cache Preflight**: [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/cloudgpu-app/cloudgpu-notebooks/blob/main/ollama-openwebui-on-rented-gpu.ipynb)
