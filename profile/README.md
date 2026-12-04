@@ -26,6 +26,7 @@ On-demand GPU rentals (per-minute billing, stops when destroyed) and an OpenAI-c
 
 ## Quick Launch in Google Colab
 
+- **ExLlamaV2 & TabbyAPI (EXL2 + Q4/Q8/FP16 KV-Cache) VRAM Preflight & `config.yml` Builder**: [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/cloudgpu-app/cloudgpu-notebooks/blob/main/exllamav2-tabbyapi-vram-preflight-on-rented-gpu.ipynb)
 - **LLaMA-Factory QLoRA / LoRA & DeepSpeed ZeRO-2/3 VRAM Preflight & YAML Builder**: [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/cloudgpu-app/cloudgpu-notebooks/blob/main/llama-factory-qlora-zero3-vram-preflight-on-rented-gpu.ipynb)
 - **`llama.cpp` (`llama-server`) GGUF + KV-Cache (`q8_0`) VRAM Preflight & Launcher**: [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/cloudgpu-app/cloudgpu-notebooks/blob/main/llama-cpp-server-gguf-vram-preflight-on-rented-gpu.ipynb)
 - **4-bit NF4 QLoRA (Unsloth / PEFT / TRL) VRAM Preflight & `SFTTrainer` Launcher**: [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/cloudgpu-app/cloudgpu-notebooks/blob/main/qlora-unsloth-peft-vram-preflight-on-rented-gpu.ipynb)
